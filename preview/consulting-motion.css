@@ -1,22 +1,22 @@
 /* Consulting: looped motion of the red elements in the service illustrations (consulting-motion-svg.zip).
-   Each element moves 2-5 px, rests, then repeats. Off for prefers-reduced-motion. */
+   Each element moves about 4-10 px (2x the mock-up), rests 0.6 s, then repeats. Off for prefers-reduced-motion. */
 @media (prefers-reduced-motion:no-preference){
-@keyframes uxm-research-wave-loop{0.0%,28.6%{transform:none}10.0%{transform:scaleY(.81)}18.0%{transform:scaleY(1.13)}100%{transform:none}}
-.uxm-research-wave{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-research-wave-loop 2520ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-ux-audit-notice-loop{0.0%,33.3%{transform:none}11.7%{transform:translate(1.6px,-1.6px) scale(1.07)}21.0%{transform:translate(-.45px,.45px)}100%{transform:none}}
-.uxm-ux-audit-notice{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-ux-audit-notice-loop 2700ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-strategy-arrow-loop{0.0%,29.4%{transform:none}10.3%{transform:translateX(3.2px)}18.5%{transform:translateX(1.1px)}100%{transform:none}}
-.uxm-strategy-arrow{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-strategy-arrow-loop 2550ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-strategy-decision-loop{0.0%,29.7%{transform:none}10.4%{transform:scale(.93)}18.7%{transform:scale(1.06)}100%{transform:none}}
-.uxm-strategy-decision{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-strategy-decision-loop 2560ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,175ms) infinite}
-@keyframes uxm-saas-column-loop{0.0%,36.6%{transform:none}12.8%{transform:scaleY(.92)}23.1%{transform:scaleY(1.14)}100%{transform:none}}
-.uxm-saas-column{transform-box:fill-box;transform-origin:50% 100%;animation:uxm-saas-column-loop 2840ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-design-system-swatch-loop{0.0%,32.6%{transform:none}11.4%{transform:translateY(-2px) scale(1.12)}20.5%{transform:translateY(-.5px)}100%{transform:none}}
-.uxm-design-system-swatch{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-system-swatch-loop 2670ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-design-system-token-loop{0.0%,27.4%{transform:none}9.6%{transform:scale(.91)}17.3%{transform:scale(1.035)}100%{transform:none}}
-.uxm-design-system-token{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-system-token-loop 2480ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,225ms) infinite}
-@keyframes uxm-design-leadership-cursor-loop{0.0%,35.3%{transform:none}12.3%{transform:translate(-3px,-4px)}22.2%{transform:translate(-2px,-3px)}100%{transform:none}}
-.uxm-design-leadership-cursor{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-leadership-cursor-loop 2780ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
-@keyframes uxm-design-leadership-comment-loop{0.0%,29.7%{transform:none}10.4%{transform:translateY(-2.2px)}18.7%{transform:translateY(-.7px)}100%{transform:none}}
-.uxm-design-leadership-comment{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-leadership-comment-loop 2560ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,220ms) infinite}
+@keyframes uxm-research-wave-loop{0.0%,54.5%{transform:none}19.1%{transform:scaleY(0.62)}34.4%{transform:scaleY(1.26)}100%{transform:none}}
+.uxm-research-wave{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-research-wave-loop 1320ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-ux-audit-notice-loop{0.0%,60.0%{transform:none}21.0%{transform:translate(3.2px,-3.2px) scale(1.14)}37.8%{transform:translate(-0.9px,0.9px)}100%{transform:none}}
+.uxm-ux-audit-notice{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-ux-audit-notice-loop 1500ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-strategy-arrow-loop{0.0%,55.6%{transform:none}19.4%{transform:translateX(6.4px)}35.0%{transform:translateX(2.2px)}100%{transform:none}}
+.uxm-strategy-arrow{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-strategy-arrow-loop 1350ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-strategy-decision-loop{0.0%,55.9%{transform:none}19.6%{transform:scale(0.86)}35.2%{transform:scale(1.12)}100%{transform:none}}
+.uxm-strategy-decision{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-strategy-decision-loop 1360ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,175ms) infinite}
+@keyframes uxm-saas-column-loop{0.0%,63.4%{transform:none}22.2%{transform:scaleY(0.84)}40.0%{transform:scaleY(1.28)}100%{transform:none}}
+.uxm-saas-column{transform-box:fill-box;transform-origin:50% 100%;animation:uxm-saas-column-loop 1640ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-design-system-swatch-loop{0.0%,59.2%{transform:none}20.7%{transform:translateY(-4.0px) scale(1.24)}37.3%{transform:translateY(-1.0px)}100%{transform:none}}
+.uxm-design-system-swatch{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-system-swatch-loop 1470ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-design-system-token-loop{0.0%,53.1%{transform:none}18.6%{transform:scale(0.82)}33.5%{transform:scale(1.07)}100%{transform:none}}
+.uxm-design-system-token{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-system-token-loop 1280ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,225ms) infinite}
+@keyframes uxm-design-leadership-cursor-loop{0.0%,62.0%{transform:none}21.7%{transform:translate(-6.0px,-8.0px)}39.1%{transform:translate(-4.0px,-6.0px)}100%{transform:none}}
+.uxm-design-leadership-cursor{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-leadership-cursor-loop 1580ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,0ms) infinite}
+@keyframes uxm-design-leadership-comment-loop{0.0%,55.9%{transform:none}19.6%{transform:translateY(-4.4px)}35.2%{transform:translateY(-1.4px)}100%{transform:none}}
+.uxm-design-leadership-comment{transform-box:fill-box;transform-origin:50% 50%;animation:uxm-design-leadership-comment-loop 1360ms cubic-bezier(.42,0,.24,1) var(--uxm-delay,220ms) infinite}
 }
