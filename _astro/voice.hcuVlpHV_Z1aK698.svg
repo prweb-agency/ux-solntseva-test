@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760">
+  <defs>
+    <linearGradient id="metal">
+      <stop stop-color="#181818"/><stop offset=".025" stop-color="#777"/><stop offset=".08" stop-color="#f8f8f8"/><stop offset=".15" stop-color="#a1a1a1"/><stop offset=".24" stop-color="#252525"/><stop offset=".3" stop-color="#505050"/><stop offset=".37" stop-color="#aaa"/><stop offset=".58" stop-color="#eee"/><stop offset=".72" stop-color="#fff"/><stop offset=".9" stop-color="#777"/><stop offset=".97" stop-color="#222"/><stop offset="1" stop-color="#bebebe"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".77" y2="1"><stop stop-color="white"/><stop offset=".26" stop-color="#666"/><stop offset=".4"/><stop offset=".68" stop-color="#eee"/><stop offset="1" stop-color="#111"/></linearGradient>
+    <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#101010"/><circle cx="2" cy="2" r="1.4" fill="#595959"/></pattern>
+    <pattern id="bars" width="258" height="36" patternUnits="userSpaceOnUse"><rect x="-1" y="0" width="260" height="13" fill="url(#metal)"/><path d="M0 1h258" stroke="#fff" opacity=".62" stroke-width="2"/><path d="M0 13h258" stroke="black" stroke-width="4"/></pattern>
+    <path id="signal" d="M0 0H44l7-10 5 26 6-37 5 26 8-5h32l8-47 8 73 8-140 8 242 9-196 9 111 8-56 7 15h13l6-15 7 30 9-55 8 94 9-126 11 163 8-121 7 51 9-21h22l8-61 8 149 10-242 10 313 9-247 10 180 9-109 8 37 11-71 10 95 8-44h14l10-25 8 49 9-25h48l13-94 10 163 12-110 8 41h110" fill="none" stroke="#ed101a" stroke-width="5" stroke-linejoin="round"/>
+    <g id="bolt"><circle r="26" fill="url(#rim)" stroke="#171717" stroke-width="3"/><circle r="17" fill="url(#metal)" stroke="#444" stroke-width="2"/><path d="M-11 0h22" stroke="#171717" stroke-width="4"/></g>
+  </defs>
+  <path fill="#0b0b0c" d="M0 0h1440v760H0z"/>
+  <circle cx="720" cy="380" r="308" fill="#f5f4f1"/>
+  <path d="M56 70h28M70 56v28m1300-28v28m-14-14h28M56 690h28m-14-14v28m1286-14h28m-14-14v28" stroke="white" stroke-width="2" opacity=".8"/>
+  <use href="#signal" transform="translate(0 380)"/><use href="#signal" transform="translate(1440 380) scale(-1 -1)"/>
+  <g transform="translate(721 352)">
+    <rect x="-27" y="195" width="54" height="314" fill="url(#metal)" stroke="#111" stroke-width="4"/>
+    <rect x="-41" y="205" width="82" height="68" rx="8" fill="url(#metal)" stroke="#111" stroke-width="4"/>
+    <path d="M-40 253h80m-80 8h80" stroke="#161616" stroke-width="4"/>
+    <path d="M-183 -14v102q0 120 122 120H61q122 0 122-120V-14" stroke="#111" fill="none" stroke-width="43" stroke-linecap="round"/>
+    <path d="M-183 -14v102q0 120 122 120H61q122 0 122-120V-14" stroke="url(#rim)" fill="none" stroke-width="33" stroke-linecap="round"/>
+    <path d="M-204 0h408" stroke="#111" stroke-width="38"/>
+    <g transform="rotate(-12) translate(-129 -206)">
+      <rect x="-7" y="-7" width="272" height="382" rx="96" fill="url(#metal)" stroke="#111" stroke-width="5"/>
+      <rect x="4" y="4" width="250" height="356" rx="88" fill="url(#mesh)" stroke="#121212" stroke-width="4"/>
+      <rect x="1" y="2" width="256" height="361" rx="87" fill="url(#bars)"/>
+      <rect x="106" y="-4" width="46" height="375" rx="16" stroke="#272727" stroke-width="3" fill="url(#metal)"/>
+      <rect x="116" y="155" width="26" height="72" rx="11" fill="#111"/>
+      <circle cx="129" cy="172" r="7" fill="#f1161a"/>
+      <path d="M121 190h16m-16 8h16m-16 8h16" stroke="#999" stroke-width="3"/>
+    </g>
+    <use href="#bolt" transform="translate(-183 0) rotate(37)"/><use href="#bolt" transform="translate(183 0) rotate(37)"/>
+  </g>
+</svg>

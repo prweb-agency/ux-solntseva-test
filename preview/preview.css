@@ -1,0 +1,132 @@
+/* Isolated preview additions to the portfolio. */
+.work-samples {
+  padding-top: var(--space-l);
+}
+.work-samples .sec-title {
+  max-width: none;
+  margin-bottom: var(--space-m);
+}
+.work-grid {
+  display: grid;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--space-l) var(--grid-gap);
+}
+.work-link {
+  display: block;
+  text-decoration: none;
+  color: var(--color-text);
+}
+.work-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 5px;
+}
+.work-media {
+  display: block;
+  background: var(--color-surface);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+.work-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.work-caption {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  gap: .28rem .7rem;
+  padding-top: var(--space-s);
+}
+.work-name {
+  font-size: clamp(1.2rem, .95rem + .8vw, 1.65rem);
+  font-weight: 550;
+  letter-spacing: -.03em;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.work-arrow {
+  grid-area: 2 / 2;
+  align-self: start;
+  margin-top: .04em;
+}
+.work-link:is(:hover,:focus-visible) .work-arrow {
+  color: var(--color-accent);
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .work-media img, .work-arrow {
+    transition: transform .48s var(--ease-out), color var(--dur-ui) ease;
+  }
+  .work-link:hover .work-media img { transform: scale(1.035); }
+  .work-link:hover .work-arrow { transform: translateX(3px); }
+}
+@media (max-width: 46rem) {
+  .work-grid { grid-template-columns: minmax(0,1fr); }
+  .work-caption { padding-top: .8rem; }
+}
+.session-example .example-body { min-width: 0; }
+.example-body > p {
+  max-width: 69ch;
+  text-wrap: pretty;
+}
+.example-body .example-intro {
+  max-width: 62ch;
+  font-size: var(--step-1);
+  letter-spacing: -.02em;
+  line-height: 1.4;
+}
+.example-body h3 {
+  margin-block: var(--space-l) .4rem;
+  font-size: var(--step-1);
+  letter-spacing: -.025em;
+  font-weight: 550;
+  line-height: 1.2;
+}
+.example-context,
+.example-takeaway {
+  color: var(--color-text-muted);
+}
+.example-pair {
+  margin-block: var(--space-m);
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,2fr);
+  gap: var(--grid-gap);
+}
+.example-pair figure {
+  border-top: 2px solid var(--color-text);
+  padding-top: var(--space-s);
+}
+.example-pair figcaption { margin-bottom: .65rem; }
+.example-pair figure:last-child { border-color: var(--color-accent); }
+.example-pair figure:last-child figcaption,
+.example-prices span {
+  color: var(--color-accent);
+}
+.example-pair blockquote {
+  max-width: 58ch;
+  margin: 0;
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+.example-body .example-prices {
+  display: inline-block;
+  --link-offset: .45rem;
+  margin-top: .5rem;
+  padding-block: .65rem;
+  font-weight: 500;
+}
+.example-prices span { margin-left: .2em; }
+@media (max-width: 44rem) {
+  .example-pair { grid-template-columns: minmax(0,1fr); }
+  .session-example .sec-head { margin-bottom: var(--space-m); }
+}
+
+/* "Where I can help your product team" moved above the contact band. */
+.team.team-moved[data-astro-cid-ter64r4f] {
+  margin-top: 0;
+  border-top: 0;
+  padding-block: var(--space-3xl);
+}

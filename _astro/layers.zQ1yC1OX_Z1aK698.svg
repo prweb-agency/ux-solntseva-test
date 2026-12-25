@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0v6" stroke="#111" stroke-width="2"/></pattern>
+    <pattern id="lines" width="25" height="15" patternUnits="userSpaceOnUse"><path d="M0 1h26" stroke="#111" stroke-width="3"/></pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="3.6" fill="#111"/></pattern>
+    <g id="corners" fill="none" stroke-width="2.5">
+      <path d="M-208-137h22m-11-11v22m383-11h22m-11-11v22M-208 137h22m-11-11v22m383-11h22m-11-11v22"/>
+    </g>
+    <g id="sheet">
+      <path d="M-220-160H220V160H-220Z" stroke="#161616" stroke-width="4"/>
+      <use href="#corners" stroke="#111"/>
+    </g>
+  </defs>
+  <path fill="#e7e7e6" d="M0 0h1440v760H0z"/>
+  <circle cx="720" cy="380" r="310" fill="#cc0a12"/>
+  <path d="M56 70h28M70 56v28m1300-28v28m-14-14h28M56 690h28m-14-14v28m1286-14h28m-14-14v28" stroke="#111" stroke-width="2"/>
+  <g transform="matrix(.96 .41 -1.02 .49 720 525)">
+    <use href="#sheet" fill="#111"/>
+    <use href="#corners" stroke="white"/>
+    <circle r="116" fill="#fff"/><circle r="90" fill="url(#hatch)"/>
+  </g>
+  <g transform="matrix(.96 .41 -1.02 .49 720 379)">
+    <use href="#sheet" fill="#fff"/>
+    <path fill="url(#dots)" d="M-166-115h332v230h-332z"/>
+    <path fill="#cc0a12" d="M-63-63H63V63H-63z"/>
+  </g>
+  <g transform="matrix(.96 .41 -1.02 .49 720 232)">
+    <use href="#sheet" fill="#fff"/>
+    <path d="M-166-110h110v220h-110z" fill="url(#lines)"/>
+    <circle cx="62" r="110" fill="#101010"/>
+    <circle cx="62" r="58" fill="#cc0a12"/>
+    <path d="M53-9h18V9H53z" fill="white"/>
+  </g>
+  <g stroke="#111" stroke-width="2" stroke-dasharray="6 8">
+    <path d="M391 218v293m658-265v293M769 380v292"/>
+  </g>
+  <path fill="#cc0a12" d="M384 211h14v14h-14zm658 28h14v14h-14zM762 373h14v14h-14z"/>
+</svg>
